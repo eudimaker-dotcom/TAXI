@@ -1,0 +1,10 @@
+{
+  "name": "Urban Kinetic",
+  "description": "Planeador de trânsito angolano e carteira digital de excelência, aproximando a rede informal de candongueiros locais da tecnologia de transporte moderna.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
